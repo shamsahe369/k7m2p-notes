@@ -1,6 +1,6 @@
 /* كنترول — service worker
    بيحفظ التطبيق على الموبايل عشان يفتح من غير نت. */
-const CACHE = 'control-v1';
+const CACHE = 'control-v2';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', event => {
